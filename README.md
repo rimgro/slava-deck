@@ -1,18 +1,18 @@
-# SLAVA — персональный AI-агент
+# SLAVA
 
-Презентация проекта SLAVA: 14 слайдов, 1920×1080, один самодостаточный
-`index.html` (шрифт Montserrat локально в `fonts/`).
+14 slides, 1920×1080. Open `index.html` offline or use `SLAVA-minimal.pdf`.
 
-## Как открыть
+## Navigation
 
-Просто откройте `index.html` в браузере. Сборка не нужна.
+- Next: right arrow, Space, Enter or click the right half.
+- Previous: left arrow, Backspace or click the left half.
+- Home / End: first / last slide.
+- Slide 1 advances manually until the fourth click, then flies into the title.
+  Slides 4, 7–9 and 11 play automatically in stages.
+  Use the arrow keys to step through them. Slide 8 flows into slide 9.
 
-## Навигация
+## Build
 
-- `→` / `Space` / `Enter` — вперёд
-- `←` / `Backspace` — назад
-- `Home` / `End` — начало и конец
-- Клик по правой половине экрана — вперёд, по левой — назад
-
-На слайде 01 первые нажатия переключают стадии анимации эволюции,
-на слайде 04 — этапы жизненного цикла агента.
+Edit `src/slides`, `src/base.css` or `src/deck.js`, then run `node build.mjs`.
+The HTML embeds the local font and illustrations. To export all slides, print
+to PDF in Chromium using CSS page size, background graphics and no margins.
